@@ -24,7 +24,11 @@ Strike off the features (~~like this~~) as they are implemented!
 
 ### Lectures
 
-- Attendance tracked from lecture directly
+- Attendance tracked from lecture directly.
+
+  - If a student is present in the lecture room for 80% of the time, they're marked as present.
+
+  - If the professor isn't in the lecture room for more than 60(?)% of the time, the lecture is considered null and void.
 
   - In case of any issues, student can raise an issue that the prof then accepts, marking them as present.
 
@@ -56,6 +60,12 @@ Strike off the features (~~like this~~) as they are implemented!
 
 ### Lectures
 
+- Cancel lectures.
+
+- Attendance of professor tracked from lecture room directly.
+
+  - If the professor isn't in the lecture room for more than 40(?)% of the time, the lecture is considered null and void.
+
 - Add, update and remove extra lectures.
 
     - Check will be made to see if timetable clear for all students in that panel, any conflicts will be reported so the professors can sort it out within themselves.
@@ -76,6 +86,8 @@ Strike off the features (~~like this~~) as they are implemented!
 
 ## For Management
 
+The permission for each module is separate, and a management account can have any combination of permissions. The permissions are set while making the management account, and can be edited by a management account with the permission to edit others' permissions.
+
 ### Users
 
 - Create, update, view and delete Student and Professor accounts.
@@ -95,3 +107,13 @@ Strike off the features (~~like this~~) as they are implemented!
 - Make and Update Timetable for all trimesters or panels.
 
   - Students' and Professors' Timetables auto-generated from this, by fetching when their selected/allotted subject panels have a lecture.
+
+### Attendance
+
+- Track attendance of users (both students and professors).
+
+  - per user.
+
+  - per course (1 course = 1 panel of 1 subject in 1 trimester).
+
+  - per lecture.

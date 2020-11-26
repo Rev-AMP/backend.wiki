@@ -14,23 +14,17 @@ Strike off the features (~~like this~~) as they are implemented!
 
 ### Timetable
 
-- Clicking on a certain period in the timetable will take you to the lecture room if it is active.
+- Clicking on a certain period in the timetable will take you to the (MS Teams) team, where you can directly join the lecture.
 
 ### Attendance
 
-- Automatically updated, no need for professor to do anything.
+- Automatically updated via MS Teams API, no need for professor to do anything.
 
 - Ability to set goals and seeing how many more classes they need to attend to achieve that goal.
 
 ### Lectures
 
-- Attendance tracked from lecture directly.
-
-  - If a student is present in the lecture room for 80% of the time, they're marked as present.
-
-  - If the professor isn't in the lecture room for more than 60(?)% of the time, the lecture is considered null and void.
-
-  - In case of any issues, student can raise an issue that the prof then accepts, marking them as present.
+- Attendance tracked from lecture directly - Teams keeps a track of each leave/join action
 
 ### Assignments
 
@@ -56,13 +50,13 @@ Strike off the features (~~like this~~) as they are implemented!
 
 ### Timetable
 
-- Clicking on a certain period in the timetable will take you to the lecture room if it is active.
+- Clicking on a certain period in the timetable will take you to the (MS Teams) team, where you can directly join the lecture.
 
 ### Lectures
 
 - Cancel lectures.
 
-- Attendance of professor tracked from lecture room directly.
+- Attendance of professor tracked via MS Teams API.
 
   - If the professor isn't in the lecture room for more than 40(?)% of the time, the lecture is considered null and void.
 

@@ -1,0 +1,1 @@
+![ERD](https://github.com/Epic-ERP/media/raw/main/2020-12-03_ERD.png)

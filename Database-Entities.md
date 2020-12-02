@@ -1,1 +1,8 @@
-- Entity 1
+- User
+  - Stuff TBD
+- Trimester
+  - Stuff TBD
+- Course
+  - Stuff TBD
+- Assignment
+  - Stuff TBD

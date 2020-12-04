@@ -4,10 +4,18 @@
 
 ## School
 
-- id
+- id (pk)
 - Name
 - Head
 
 ## User
 
--  
+- id (pk)
+- Email (unique)
+- Full name
+- Type
+- base64 encoded profile picture
+- Hashed password
+- School (foreign key)
+
+##  

@@ -1,1 +1,1 @@
-Welcome to the epic-erp wiki!
+Welcome to the Epic-ERP wiki!

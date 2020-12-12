@@ -14,27 +14,33 @@ Strike off the features (~~like this~~) as they are implemented!
 
 ### Timetable
 
-- Clicking on a certain period in the timetable will take you to the (MS Teams) team, where you can directly join the lecture.
-
 ### Attendance
-
-- Automatically updated via MS Teams API, no need for professor to do anything.
 
 - Ability to set goals and seeing how many more classes they need to attend to achieve that goal.
 
-### Lectures
+### CBCS
+
+### Extras
+
+#### Lectures
 
 - Attendance tracked from lecture directly - Teams keeps a track of each leave/join action
 
-### Assignments
+#### Timetable
+
+- Clicking on a certain period in the timetable will take you to the (MS Teams) team, where you can directly join the lecture.
+
+#### Attendance
+
+- Automatically updated via MS Teams API, no need for professor to do anything.
+
+#### Assignments
 
 - Can view the template for the write-up.
 
 - Can view exactly what all files need to be uploaded.
 
 - Can view the submission dates.
-
-### CBCS
 
 ## For Professors
 
@@ -44,21 +50,13 @@ Strike off the features (~~like this~~) as they are implemented!
 
 - Reset password.
 
-- View name, roll no., address, phone no.
+- View name, ID, address, phone no.
 
   - Can submit a change for review, needs to be accepted by management.
-
-### Timetable
-
-- Clicking on a certain period in the timetable will take you to the (MS Teams) team, where you can directly join the lecture.
 
 ### Lectures
 
 - Cancel lectures.
-
-- Attendance of professor tracked via MS Teams API.
-
-  - If the professor isn't in the lecture room for more than 40(?)% of the time, the lecture is considered null and void.
 
 - Add, update and remove extra lectures.
 
@@ -72,11 +70,23 @@ Strike off the features (~~like this~~) as they are implemented!
 
 - Monitor the overall attendance of their students in all their allotted classes.
 
-### Assignments
+### Extra
+
+#### Attendance
+
+- Attendance of professor tracked via MS Teams API.
+
+  - If the professor isn't in the lecture room for more than 40(?)% of the time, the lecture is considered null and void.
+
+#### Assignments
 
 - Create, update and delete assignments in their allotted classes.
 
 - View and grade all submissions for their assignments.
+
+#### Timetable
+
+- Clicking on a certain period in the timetable will take you to the (MS Teams) team, where you can directly join the lecture.
 
 ## For Management
 
